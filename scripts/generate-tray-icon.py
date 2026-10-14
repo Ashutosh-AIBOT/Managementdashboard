@@ -7,6 +7,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "resources"
 MASTER = ROOT / "build" / "icon-master.png"
